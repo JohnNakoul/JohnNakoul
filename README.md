@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm John 👋</h1>
 <p align="center">
-  Software engineer from Montréal · M.Eng. in Software Engineering (Data Analytics &amp; AI) at Polytechnique Montréal<br/>
+  Software Engineer from Montréal · M.Eng. in Software Engineering (Data Analytics &amp; AI) at Polytechnique Montréal<br/>
 </p>
 
 <p align="center">
