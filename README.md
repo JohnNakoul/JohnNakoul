@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm John 👋</h1>
 <p align="center">
-  Software engineer · M.Eng. in Software Engineering (Data Analytics &amp; AI) at Polytechnique Montréal<br/>
+  Software engineer from Montréal · M.Eng. in Software Engineering (Data Analytics &amp; AI) at Polytechnique Montréal<br/>
   Incoming Software Engineer Intern at <b>Shopify</b> (Winter 2027)
 </p>
 
@@ -11,10 +11,18 @@
 
 ---
 
+### About me
+
+- 🛠️ I like building complete systems: real-time backends, cloud infrastructure, desktop tools for engineers, embedded firmware, and the CI/CD that ships them.
+- 📊 Lately: data processing and visualization in **C++** and **Python**, and AI-assisted dev workflows.
+- 🎮 Outside of school and work: game servers, game AI, and esports (founded and captained a university esports team ranked 2nd in Canada).
+- 🇫🇷 / 🇬🇧 Bilingual: French and English.
+
 ### Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**rinkside-launcher**](https://github.com/b9llach/rinkside-launcher) | Desktop launcher, setup and game installer for RinkSide, a community-run online hockey game with 10k+ players: install from your own disc, play online, profiles, friends, self-updates | Rust · Tauri 2 · Windows / Linux |
 | [**realtime-quiz-platform**](https://github.com/JohnNakoul/realtime-quiz-platform) | Kahoot-style multiplayer quiz with live lobbies, chat, shop and leaderboards, on web and mobile | TypeScript · Angular · Flutter · Node.js · Socket.IO · MongoDB |
 | [**hex-ai-agent**](https://github.com/JohnNakoul/hex-ai-agent) | Game-playing AI for Hex: minimax + alpha-beta, Zobrist transposition table, Dijkstra evaluation | Python |
 | [**aws-mysql-cluster-gatekeeper**](https://github.com/JohnNakoul/aws-mysql-cluster-gatekeeper) | One-command AWS deployment of a replicated MySQL cluster behind a Gatekeeper/Proxy security layer, with routing benchmarks | Python · AWS EC2 · boto3 · MySQL · Flask |
