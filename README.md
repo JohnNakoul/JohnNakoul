@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm John 👋</h1>
 <p align="center">
   Software engineer from Montréal · M.Eng. in Software Engineering (Data Analytics &amp; AI) at Polytechnique Montréal<br/>
-  Incoming Software Engineer Intern at <b>Shopify</b> (Winter 2027)
 </p>
 
 <p align="center">
@@ -10,13 +9,6 @@
 </p>
 
 ---
-
-### About me
-
-- 🛠️ I like building complete systems: real-time backends, cloud infrastructure, desktop tools for engineers, embedded firmware, and the CI/CD that ships them.
-- 📊 Lately: data processing and visualization in **C++** and **Python**, and AI-assisted dev workflows.
-- 🎮 Outside of school and work: game servers, game AI, and esports (founded and captained a university esports team ranked 2nd in Canada).
-- 🇫🇷 / 🇬🇧 Bilingual: French and English.
 
 ### Featured projects
 
